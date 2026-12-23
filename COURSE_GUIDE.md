@@ -2,7 +2,7 @@
 
 Harbour English is a public educational website hosted on GitHub Pages from main, root. Keep this repository as the only public site source.
 
-Current lessons: Day 01 Who Bears the Risk?; Day 02 Who Gives the Instructions?; Day 03 From Request to Placement. Next planned: Day 04 Describing the Exposure.
+Current lessons: Day 01 Who Bears the Risk?; Day 02 Who Gives the Instructions?; Day 03 From Request to Placement; Day 04 Describing the Exposure. Next planned: Day 05 Premiums, Limits and Deductibles.
 
 For each new lesson, read existing lessons and index.html to avoid repetition. Add lessons/day-NN.html using the existing self-contained layout. English正文 should contain 1,700–2,000 words, approximately 15 minutes at 116–130 wpm, with Traditional Chinese below every sentence. Preserve full/section/sentence playback, pause/resume/stop, English voice selection, speed, repeats, gaps, translation toggle, 12 vocabulary items, 3 comprehension questions with answers, speaking practice, source notes, and links to the course homepage and adjacent available lessons.
 
